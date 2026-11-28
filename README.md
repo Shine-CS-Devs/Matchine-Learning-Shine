@@ -1,22 +1,46 @@
 # Matchine-Learning-Shine
 
-โปรเจกต์ฝึกฝนและเก็บผลงานด้าน Machine Learning
+repository นี้เป็นที่เก็บงานของผมในรายวิชา **Machine Learning (ML)** สำหรับนักศึกษาสาขา **วิศวกรรมคอมพิวเตอร์ (CPE)** **มหาวิทยาลัยเทคโนโลยีราชมงคลธัญบุรี (RMUTT)** ประกอบด้วยแล็บ โค้ด งานที่ได้รับมอบหมาย โปรเจกต์ และสิ่งที่ได้เรียนรู้ระหว่างเรียน
 
-## รายละเอียดโปรเจกต์
+> เนื้อหารายวิชาและหัวข้อการเรียนอ้างอิงจากเอกสารรายวิชาของอาจารย์ผู้สอน repository นี้เป็นงานและบันทึกส่วนตัวของนักศึกษา
 
-อธิบายสั้นๆ ว่าโปรเจกต์นี้ทำอะไร แก้ปัญหาอะไร และใช้ข้อมูลชุดไหน
+## เกี่ยวกับรายวิชา
 
-## สิ่งที่ใช้
+**คำอธิบายรายวิชา:** หลักการพื้นฐานของการเรียนรู้ของเครื่อง (Fundamental of Machine Learning), การเรียนรู้แบบมีผู้สอนและไม่มีผู้สอน (Supervised and Unsupervised Learning), การจำแนกประเภท (Classification), การจัดกลุ่ม (Clustering), ต้นไม้ตัดสินใจ (Decision Tree), K-Nearest Neighbors, โครงข่ายประสาทเทียม (Artificial Neural Networks), การเรียนรู้แบบเบย์ (Bayesian Learning), Support Vector Machine และขั้นตอนวิธีเชิงพันธุกรรม (Genetic Algorithm)
 
-- Python 3.10+
-- NumPy / Pandas
-- scikit-learn
-- Jupyter Notebook
+รายวิชานี้เรียนตามคำอธิบายรายวิชาทางการ และเพิ่มเทคนิคสมัยใหม่ งานประยุกต์ใช้จริง และโปรเจกต์ภาคปฏิบัติ หัวข้อที่เรียนจริงอยู่ในส่วนเนื้อหารายวิชาด้านล่าง
+
+## เนื้อหารายวิชา
+
+| บทที่ | หัวข้อ | สถานะงานของผม |
+|---|---|---|
+| ML-01 | Introduction | ⬜ |
+| ML-02 | Data Preprocessing | ⬜ |
+| ML-03 | Regression & Classification | ⬜ |
+| ML-04 | K-Nearest Neighbor | ⬜ |
+| ML-05 | Support Vector Machine | ⬜ |
+| ML-06 | Neural Network | ⬜ |
+| ML-07 | Convolutional Neural Network | ⬜ |
+| ML-08 | Deep Convolutional Neural Network | ⬜ |
+| ML-09 | Object Detection I | ⬜ |
+| ML-10 | Object Detection II | ⬜ |
+| ML-11 | Applications I | ⬜ |
+| ML-12 | Applications II | ⬜ |
+
+อัปเดตสถานะเป็น ✅ เมื่อทำงานของบทนั้นเสร็จ
+
+## ใน repository นี้มีอะไรบ้าง
+
+- 💻 แล็บปฏิบัติการ (Laboratory Exercises)
+- 🐍 โค้ด Python
+- 📝 งานที่ได้รับมอบหมาย (Assignments)
+- 🚀 โปรเจกต์ประจำรายวิชา (Course Projects)
+- 📚 บันทึกและแหล่งเรียนรู้เพิ่มเติม
 
 ## เริ่มต้นใช้งาน
 
 ```bash
-# 1. โคลนโปรเจกต์
+# 1. โคลน repository
 git clone https://github.com/Shine-CS-Devs/Matchine-Learning-Shine.git
 cd Matchine-Learning-Shine
 
@@ -24,24 +48,23 @@ cd Matchine-Learning-Shine
 python -m venv .venv
 source .venv/bin/activate   # Windows: .venv\Scripts\activate
 
-# 3. ติดตั้งไลบรารี
+# 3. ติดตั้งไลบรารี (เมื่อมีไฟล์ requirements.txt)
 pip install -r requirements.txt
 ```
 
-## โครงสร้างโปรเจกต์
+## โครงสร้าง repository (แผน)
 
 ```
 .
-├── data/          # ชุดข้อมูล
-├── notebooks/     # Jupyter Notebook สำหรับทดลอง
-├── src/           # โค้ดหลัก
+├── ML-01_Introduction/
+├── ML-02_Data-Preprocessing/
+├── ...
+├── projects/
 └── README.md
 ```
 
-## ผลลัพธ์
-
-ใส่ผลการทดลอง เช่น ความแม่นยำของโมเดล กราฟ หรือภาพหน้าจอ
+แต่ละโฟลเดอร์เก็บโค้ด โน้ตบุ๊ก และผลลัพธ์ของบทนั้น โครงสร้างอาจปรับตามงานที่ได้รับจริง
 
 ## ผู้จัดทำ
 
-Shine-CS-Devs
+นักศึกษา CPE, RMUTT · GitHub: [@Shine-CS-Devs](https://github.com/Shine-CS-Devs)
