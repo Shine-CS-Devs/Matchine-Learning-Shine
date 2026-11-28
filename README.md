@@ -37,34 +37,6 @@ repository นี้เป็นที่เก็บงานของผมใ
 - 🚀 โปรเจกต์ประจำรายวิชา (Course Projects)
 - 📚 บันทึกและแหล่งเรียนรู้เพิ่มเติม
 
-## เริ่มต้นใช้งาน
-
-```bash
-# 1. โคลน repository
-git clone https://github.com/Shine-CS-Devs/Matchine-Learning-Shine.git
-cd Matchine-Learning-Shine
-
-# 2. สร้าง virtual environment
-python -m venv .venv
-source .venv/bin/activate   # Windows: .venv\Scripts\activate
-
-# 3. ติดตั้งไลบรารี (เมื่อมีไฟล์ requirements.txt)
-pip install -r requirements.txt
-```
-
-## โครงสร้าง repository (แผน)
-
-```
-.
-├── ML-01_Introduction/
-├── ML-02_Data-Preprocessing/
-├── ...
-├── projects/
-└── README.md
-```
-
-แต่ละโฟลเดอร์เก็บโค้ด โน้ตบุ๊ก และผลลัพธ์ของบทนั้น โครงสร้างอาจปรับตามงานที่ได้รับจริง
-
 ## ผู้จัดทำ
 
 นักศึกษา CPE, RMUTT · GitHub: [@Shine-CS-Devs](https://github.com/Shine-CS-Devs)
